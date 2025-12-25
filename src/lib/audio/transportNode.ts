@@ -16,7 +16,6 @@ export function createTransportNode(): TransportNode {
   transport.loop = true;
   transport.loopEnd = "1m";
 
-
   return {
     get bpm() {
       if (!transport) return 0;

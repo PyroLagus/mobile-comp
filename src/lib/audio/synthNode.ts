@@ -22,7 +22,7 @@ function degreeToChromatic(degree: number, octave: number) {
 
 export function createSynthNode(): SynthNode {
 	const synth = new Tone.PolySynth().toDestination();
-	synth.maxPolyphony = 8;
+	//synth.maxPolyphony = 8;
 
 	return {
 		trigger(e) {

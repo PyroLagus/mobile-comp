@@ -78,7 +78,6 @@ export function createSequencerNode(
       });
     }
 
-
     if (!currentStep.active) return;
 
     for (const fn of outputs) {

@@ -30,8 +30,8 @@
 		isPlaying.set(false);
 	};
 
-	const intervals = ['4n', '1n', '2n', '8n', '16n'];
-	const durations = ['16n', '1n', '2n', '4n', '8n'];
+	const intervals = ['4n', '1n', '2n', '8n', '16n', '32n', '64n'];
+	const durations = ['16n', '1n', '2n', '4n', '8n', '32n', '64n', '128n'];
 </script>
 
 <div class="node">
